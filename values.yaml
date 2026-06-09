@@ -1,0 +1,30 @@
+# Baseline MinIO values. Override ingress hosts, persistence, and credentials in your deployment values.
+
+minio:
+  clusterDomain: example.com
+  replicas: 4
+  mode: distributed
+  drivesPerNode: 4
+  pools: 1
+  users:
+    - accessKey: minioadmin
+      existingSecret: minio
+      existingSecretKey: secretKey
+      policy: consoleAdmin
+  ingress:
+    enabled: true
+    ingressClassName: nginx
+    annotations:
+      external-dns.alpha.kubernetes.io/target: example.com
+      nginx.ingress.kubernetes.io/enable-global-auth: "false"
+    path: /
+    hosts:
+      - minio.example.com
+      - s3.example.com
+  persistence:
+    enabled: false
+
+onepassworditem:
+  enabled: true
+  defaultVault: ""
+  items: []
