@@ -3,7 +3,7 @@ name: minio
 description: MinIO object storage — distributed mode via official min.io chart with optional OnePasswordItem secrets sync.
 type: application
 version: 1.0.0
-appVersion: "RELEASE.2024-01-01"
+appVersion: "1.0.0"
 kubeVersion: ">=1.22.0-0"
 keywords:
   - minio
