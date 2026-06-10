@@ -1,0 +1,31 @@
+apiVersion: v1
+entries:
+  minio:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-06-10T02:41:16.971525887Z"
+    dependencies:
+    - name: minio
+      repository: https://charts.min.io
+      version: 5.3.0
+    - name: onepassworditem
+      repository: https://expectedbehaviors.github.io/OnePasswordItem-helm
+      version: 1.1.1
+    description: MinIO object storage — distributed mode via official min.io chart
+      with optional OnePasswordItem secrets sync.
+    digest: 0d60fc532bceaa7b1fa5a6c09ebb640514ac8abd76dc5944b2d959581f5fc0f6
+    home: https://min.io
+    keywords:
+    - minio
+    - s3
+    - object-storage
+    kubeVersion: '>=1.22.0-0'
+    name: minio
+    sources:
+    - https://github.com/minio/minio
+    - https://github.com/minio/charts
+    type: application
+    urls:
+    - https://expectedbehaviors.github.io/minio/minio-1.0.0.tgz
+    version: 1.0.0
+generated: "2026-06-10T02:41:16.968998476Z"
